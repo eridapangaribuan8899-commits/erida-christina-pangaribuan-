@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Erida Christina Pangaribuan - KELAS 12</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f3e5d0;
+            color: #3e2723;
+            padding: 0;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #5d4037;
+            color: #fff;
+            padding: 15px 0;
+        }
+
+        .nav-container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Content */
+        main {
+            width: 90%;
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #d7ccc8;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #4e342e;
+        }
+
+        form label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #8d6e63;
+            background-color: #fbe9e7;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #6d4c41;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #5d4037;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #5d4037;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <h2>Erida STORE</h2>
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Produk</a></li>
+                <li><a href="#">Tentang</a></li>
+                <li><a href="#">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Form Pemesanan Produk</h1>
+
+        <form action="" method="POST" enctype="multipart/form-data">
+            <label>Nama Produk:<br>
+                <input type="text" name="nama_produk" required>
+            </label>
+
+            <label>Jenis Make Up:<br>
+                <select name="kategori" required>
+                    <option value="" disabled selected>Pilih Kategori</option>
+                    <option value="make up">Make Up</option>
+                    <option value="lipstik">Lipstik</option>
+                    <option value="blush on">Blush On</option>
+                    <option value="eyeshadow">Eyeshadow</option>
+                    <option value="eyeliner">Eyeliner</option>
+                    <option value="maskara">Maskara</option>
+                </select>
+            </label>
+
+            <label>Shade Make Up:<br>
+                <textarea name="shade" required></textarea>
+            </label>
+
+            <label>Nomor HP:<br>
+                <input type="number" name="no_hp" required>
+            </label>
+
+            <label>Pesan untuk Penjual:<br>
+                <textarea name="pesan" required></textarea>
+            </label>
+
+            <label>Jumlah Pemesanan:<br>
+                <input type="number" name="jumlah" required>
+            </label>
+
+            <button type="submit" name="submit">Tambah Produk</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Erida STORE | Kelas 12</p>
+    </footer>
+
+</body>
+</html>
